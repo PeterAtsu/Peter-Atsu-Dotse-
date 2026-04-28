@@ -1,0 +1,12 @@
+# Core HTTP
+requests>=2.31.0
+
+# Sentiment analysis (prefer vaderSentiment; nltk is the fallback)
+vaderSentiment>=3.3.2
+nltk>=3.8.1          # fallback VADER + future NLP expansion
+
+# Data handling (used for potential CSV post-processing extensions)
+pandas>=2.1.0
+
+# Scheduling (optional — use with schedule_monitor.py)
+schedule>=1.2.0
