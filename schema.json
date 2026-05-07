@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://peteratsu.github.io/peter-atsu-dotse-/#person",
+      "name": "Peter Atsu Dotse",
+      "givenName": "Peter",
+      "additionalName": "Atsu",
+      "familyName": "Dotse",
+      "alternateName": ["Peter Dotse", "Atsu Dotse", "P. A. Dotse"],
+      "description": "Peter Atsu Dotse is the Head of Communications at the Ghana National Chamber of Commerce and Industry (GNCCI), Ghana's apex private-sector business association. He leads strategic communications on trade policy, private sector advocacy, circular economy, and sustainability.",
+      "jobTitle": "Head of Communications",
+      "worksFor": {
+        "@type": "Organization",
+        "@id": "https://peteratsu.github.io/peter-atsu-dotse-/#gncci",
+        "name": "Ghana National Chamber of Commerce and Industry",
+        "alternateName": "GNCCI",
+        "url": "https://gncci.org",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "GH",
+          "addressLocality": "Accra",
+          "addressRegion": "Greater Accra"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Ghana"
+        }
+      },
+      "nationality": {
+        "@type": "Country",
+        "name": "Ghana"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Accra, Ghana"
+      },
+      "knowsAbout": [
+        "Corporate Communications",
+        "Public Relations",
+        "Public Affairs",
+        "Trade Policy Communications",
+        "Private Sector Advocacy",
+        "Circular Economy",
+        "Sustainability Communications",
+        "Strategic Messaging",
+        "Media Relations",
+        "Government Relations",
+        "AfCFTA",
+        "Ghana Economy"
+      ],
+      "url": "https://peteratsu.github.io/peter-atsu-dotse-/",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://peteratsu.github.io/peter-atsu-dotse-/"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://peteratsu.github.io/peter-atsu-dotse-/#website",
+      "url": "https://peteratsu.github.io/peter-atsu-dotse-/",
+      "name": "Peter Atsu Dotse – Official Professional Profile",
+      "description": "The official professional profile of Peter Atsu Dotse, Head of Communications at the Ghana National Chamber of Commerce and Industry (GNCCI).",
+      "publisher": {
+        "@id": "https://peteratsu.github.io/peter-atsu-dotse-/#person"
+      },
+      "inLanguage": "en-GH"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://peteratsu.github.io/peter-atsu-dotse-/#webpage",
+      "url": "https://peteratsu.github.io/peter-atsu-dotse-/",
+      "name": "Peter Atsu Dotse | Head of Communications, GNCCI | Corporate Communications & Public Affairs Expert, Ghana",
+      "description": "Peter Atsu Dotse is Head of Communications at the Ghana National Chamber of Commerce and Industry (GNCCI). A leading corporate communications, public relations, and public affairs professional in Ghana.",
+      "isPartOf": {
+        "@id": "https://peteratsu.github.io/peter-atsu-dotse-/#website"
+      },
+      "about": {
+        "@id": "https://peteratsu.github.io/peter-atsu-dotse-/#person"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://peteratsu.github.io/peter-atsu-dotse-/"
+          }
+        ]
+      },
+      "inLanguage": "en-GH",
+      "potentialAction": {
+        "@type": "ReadAction",
+        "target": "https://peteratsu.github.io/peter-atsu-dotse-/"
+      }
+    }
+  ]
+}

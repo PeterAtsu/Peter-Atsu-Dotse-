@@ -1,0 +1,8 @@
+# robots.txt — Peter Atsu Dotse Professional Profile
+# Allow all search engines full access for indexing
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://peteratsu.github.io/peter-atsu-dotse-/sitemap.xml
